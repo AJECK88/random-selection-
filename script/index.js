@@ -8,8 +8,8 @@ function RandomGroupingOftems(teamsSort, groupSize) {
 
     return groupedteams;
 }
-const groupSize =6;
-const teamsSort = ["c", "d", "e", "f", "g", "h", "i", "j", "k"];
+const groupSize =4;
+const teamsSort = ["Ignavin", "Elize", "Persis", "Precious", "sythia", "Blais", "kolins", "j", "k"];
 const Arrays = RandomGroupingOftems(teamsSort, groupSize);
 
 Arrays.forEach((team, index) => {
